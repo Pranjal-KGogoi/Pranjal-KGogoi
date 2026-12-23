@@ -180,9 +180,6 @@
   </g>
 
 
-<a href="https://github.com/Pranjal-KGogoi">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=FF8C42&center=true&vCenter=true&width=720&lines=Cities+are+islands+of+heat+%F0%9F%8F%99%EF%B8%8F%F0%9F%94%A5;I+study+them+from+space+%F0%9F%9B%B0%EF%B8%8F;Urban+Heat+Island+%E2%80%A2+Thermal+Remote+Sensing;Land+Surface+Temperature+%E2%80%A2+GeoAI;Turning+thermal+pixels+into+cooler+cities" alt="typing intro"/>
-</a>
 
 <p>
   <img src="https://img.shields.io/badge/🌡️_Urban_Heat_Island-researcher-e63946?style=for-the-badge&labelColor=1a1033"/>
