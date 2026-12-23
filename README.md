@@ -69,11 +69,17 @@ Thermal comfort and heat stress: who feels the heat, and how cities can cool dow
 > Concrete, asphalt and dense buildings absorb sunlight and hold on to heat. Vegetation and water are replaced, so less heat is lost through evaporation, and traffic, air-conditioning and industry add waste heat.
 > The result is a city that is measurably **hotter than its rural surroundings**, by day and especially by night.
 
-From space, it is measured as the **Surface Urban Heat Island Intensity**:
+From space, it is measured as the **Surface Urban Heat Island Intensity**, the difference in Land Surface Temperature between the city and its rural surroundings:
 
-$$
-\text{SUHII} = \overline{LST}_{\text{urban}} - \overline{LST}_{\text{rural}}
-$$
+```math
+\Large \mathrm{SUHII} \;=\; \overline{LST}_{\,urban} \;-\; \overline{LST}_{\,rural}
+```
+
+Land Surface Temperature itself comes from a satellite's thermal band, by correcting the brightness temperature $BT$ for surface emissivity $\varepsilon$:
+
+```math
+\Large LST \;=\; \frac{BT}{1 + \left(\dfrac{\lambda\,BT}{\rho}\right)\ln\varepsilon}
+```
 
 ```mermaid
 flowchart LR
@@ -88,46 +94,45 @@ flowchart LR
     classDef cool fill:#2a9d8f,stroke:#9be7da,color:#ffffff
 ```
 
+</td>
+<td width="33%" align="center" valign="top">
 
+## Why UHI matters for India
 
+<p align="center">
+ <img width="1200" height="520" alt="india-heat" src="https://github.com/user-attachments/assets/0122964f-5acc-4676-8354-d1bcee71228f" />
+</p>
 
-
-</details>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1d4e89,25:2a9d8f,50:ffd166,75:fb5607,100:d00000&height=4" width="100%"/>
-
-## 🧮 Thermal toolbox
+India is urbanising fast, and much of the country is already hot. When cities replace fields, trees and water bodies with concrete, the extra urban heat lands on top of heatwaves that are getting longer and more intense.
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" align="center" valign="top">
 
-**Spectral indices**
-
-| Index | Formula | Tells me |
-|---|---|---|
-| 🌿 NDVI | $\frac{NIR - Red}{NIR + Red}$ | Vegetation cooling |
-| 🏢 NDBI | $\frac{SWIR_1 - NIR}{SWIR_1 + NIR}$ | Built-up surfaces |
-| 💧 MNDWI | $\frac{Green - SWIR_1}{Green + SWIR_1}$ | Water bodies |
-| 🔥 UTFVI | $\frac{T_s - T_{mean}}{T_s}$ | Thermal discomfort |
+### 🏙️ 480 M → 951 M
+Urban population expected to almost **double between 2020 and 2050**, so most of tomorrow's cities are still to be built
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" align="center" valign="top">
 
-**UTFVI ecological evaluation**
+### 🔥 +71 %
+Rise in **exposure to extreme heat** in India's largest cities over the past three decades
 
-| UTFVI | UHI phenomenon | Ecology |
-|---|---|---|
-| 🟦 < 0 | None | Excellent |
-| 🟩 0 – 0.005 | Weak | Good |
-| 🟨 0.005 – 0.010 | Middle | Normal |
-| 🟧 0.010 – 0.015 | Strong | Bad |
-| 🟥 0.015 – 0.020 | Stronger | Worse |
-| 🟪 > 0.020 | Strongest | Worst |
+</td>
+<td width="33%" align="center" valign="top">
+
+### 🏛️ 2013
+**Ahmedabad** launched South Asia's first **Heat Action Plan** after the deadly 2010 heatwave
 
 </td>
 </tr>
 </table>
+
+**Who feels it most:** outdoor workers, street vendors, the elderly, children, and families in dense settlements with tin or concrete roofs and little shade. Hot nights give the body no chance to recover.
+
+**What helps:** more trees and green space, cool and reflective roofs, protecting water bodies, smarter building design, and heat action plans that warn people before extreme heat arrives. Thermal remote sensing shows **where** a city is hottest, so these measures can go where they are needed most.
+
+<sub>Sources: World Bank, <a href="https://www.worldbank.org/en/news/press-release/2025/07/22/india-has-a-critical-opportunity-to-drive-resilient-urban-development-says-new-world-bank-report"><i>Towards Resilient and Prosperous Cities in India</i> (2025)</a> · NRDC, <a href="https://www.nrdc.org/resources/increasing-resilience-extreme-heat-health-risks-across-rapidly-urbanizing-india">Ahmedabad Heat Action Plan</a></sub>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1d4e89,25:2a9d8f,50:ffd166,75:fb5607,100:d00000&height=4" width="100%"/>
 
