@@ -181,7 +181,7 @@ Rise in **exposure to extreme heat** in India's largest cities over the past thr
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Pranjal-KGogoi&bg_color=0d1117&color=ffd166&line=fb5607&point=ffffff&area=true&area_color=fb5607&hide_border=true&title_color=ff8c42"/>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1d4e89,25:2a9d8f,50:ffd166,75:fb5607,100:d00000&height=4" width="100%"/>
+
 
 ## 🤝 Let's connect: let's cool our cities together
 
