@@ -1,22 +1,21 @@
-<!-- Profile README · Pranjal Kumar Gogoi · upload this file AND uhi-banner.svg to the Pranjal-KGogoi repository -->
+<!-- Profile README · Pranjal Kumar Gogoi · keep uhi-banner.svg next to this file in the Pranjal-KGogoi repository -->
 
 <div align="center">
 
 <img src="./uhi-banner.svg" width="100%" alt="Thermal skyline showing the urban heat island temperature profile"/>
 
 <a href="https://github.com/Pranjal-KGogoi">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=FF8C42&center=true&vCenter=true&width=720&lines=Cities+are+islands+of+heat+%F0%9F%8F%99%EF%B8%8F%F0%9F%94%A5;I+measure+them+from+space+%F0%9F%9B%B0%EF%B8%8F;LST+%E2%80%A2+SUHII+%E2%80%A2+UTFVI+%E2%80%A2+LULC;Random+Forest+%2B+SHAP+%E2%80%A2+ConvLSTM+%E2%80%A2+WRF;From+thermal+pixels+to+heat+action+plans" alt="typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=FF8C42&center=true&vCenter=true&width=720&lines=Cities+are+islands+of+heat+%F0%9F%8F%99%EF%B8%8F%F0%9F%94%A5;I+study+them+from+space+%F0%9F%9B%B0%EF%B8%8F;Urban+Heat+Island+%E2%80%A2+Thermal+Remote+Sensing;Land+Surface+Temperature+%E2%80%A2+GeoAI;Turning+thermal+pixels+into+cooler+cities" alt="typing intro"/>
 </a>
 
 <p>
   <img src="https://img.shields.io/badge/🌡️_Urban_Heat_Island-researcher-e63946?style=for-the-badge&labelColor=1a1033"/>
-  <img src="https://img.shields.io/badge/🛰️_Thermal_Remote_Sensing-Landsat_%7C_MODIS-fb5607?style=for-the-badge&labelColor=1a1033"/>
+  <img src="https://img.shields.io/badge/🛰️_Thermal_Remote_Sensing-domain-fb5607?style=for-the-badge&labelColor=1a1033"/>
   <img src="https://img.shields.io/badge/🤖_GeoAI-ML_%2F_DL-ffb703?style=for-the-badge&labelColor=1a1033"/>
 </p>
 <p>
-  <img src="https://img.shields.io/badge/IIT_Roorkee-Earth_Sciences-8B0000?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Study_period-2015–2025-2a9d8f?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Projections-2030_%7C_2050-1d4e89?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Ph.D._Scholar-IIT_Roorkee-8B0000?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Earth_Sciences-🌏-2a9d8f?style=flat-square"/>
   <img src="https://komarev.com/ghpvc/?username=Pranjal-KGogoi&style=flat-square&color=ff8c42&label=Profile+views"/>
 </p>
 
@@ -26,18 +25,47 @@
 
 ## 🔥 Hi, I'm Pranjal
 
-I'm a **Ph.D. scholar at IIT Roorkee** studying the **Urban Heat Island (UHI)**: why Indian cities run hotter than the countryside around them, what drives that heat, and how it will grow.
-I work with **satellite thermal data**, **machine learning and deep learning**, and **urban climate models**, and I try to connect what the pixels show to the people living under them.
+I'm a **Ph.D. scholar in Earth Sciences at IIT Roorkee**. My domain is the **Urban Heat Island (UHI)** and **thermal remote sensing**: using satellite thermal data to understand why cities get hotter than their surroundings, and what that means for the people who live in them.
 
 ```yaml
-researcher:  Pranjal Kumar Gogoi
-lab:         Department of Earth Sciences, IIT Roorkee
-supervisor:  Prof. Ajanta Goswami
-question:    How do land-use change and urban form drive surface heat across India's climate zones?
-cities:      [Jodhpur, Patna, Guwahati, Visakhapatnam, Pune]
-period:      2015 → 2025   # projections to 2030 & 2050
-home:        Duliajan, Assam 🍃
+domain:     [Urban Heat Island, Thermal Remote Sensing, Urban Climate]
+tools_of:   [Land Surface Temperature, Spectral Indices, GeoAI]
+based_in:   India 🇮🇳
+open_to:    collaborations · discussions · learning together
 ```
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1d4e89,25:2a9d8f,50:ffd166,75:fb5607,100:d00000&height=4" width="100%"/>
+
+## 🌡️ What I work on
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+
+### 🏙️
+**Urban Heat Islands**
+
+Why cities run hotter than the countryside, where the hotspots are and how they change as cities grow
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### 🛰️
+**Thermal Remote Sensing**
+
+Land Surface Temperature from satellite thermal infrared sensors, from raw bands to temperature maps
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### 🧍
+**Heat & People**
+
+Thermal comfort and heat stress: who feels the heat, and how cities can cool down
+
+</td>
+</tr>
+</table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1d4e89,25:2a9d8f,50:ffd166,75:fb5607,100:d00000&height=4" width="100%"/>
 
@@ -46,17 +74,30 @@ home:        Duliajan, Assam 🍃
 > Concrete, asphalt and dense buildings absorb sunlight and hold on to heat. Vegetation and water are replaced, so less heat is lost through evaporation, and traffic, air-conditioning and industry add waste heat.
 > The result is a city that is measurably **hotter than its rural surroundings**, by day and especially by night.
 
-From space, I measure it as the **Surface Urban Heat Island Intensity**:
+From space, it is measured as the **Surface Urban Heat Island Intensity**:
 
 $$
 \text{SUHII} = \overline{LST}_{\text{urban}} - \overline{LST}_{\text{rural}}
 $$
 
+```mermaid
+flowchart LR
+    A["🛰️ Thermal infrared<br/>satellite data"]:::sat --> B["🌡️ Land Surface<br/>Temperature"]:::hot
+    B --> C["🔥 Urban Heat<br/>Island"]:::hot
+    C --> D["🧍 Heat stress<br/>on people"]:::ml
+    D --> E["🌳 Cooler, livable<br/>cities"]:::cool
+
+    classDef sat fill:#1d4e89,stroke:#4cc9f0,color:#ffffff
+    classDef hot fill:#fb5607,stroke:#ffd166,color:#ffffff
+    classDef ml fill:#d00000,stroke:#ffd166,color:#ffffff
+    classDef cool fill:#2a9d8f,stroke:#9be7da,color:#ffffff
+```
+
 <details>
 <summary><b>🛰️ How Land Surface Temperature is retrieved (click to expand)</b></summary>
 <br>
 
-From the Landsat 8/9 TIRS thermal band, brightness temperature $BT$ is corrected for surface emissivity $\varepsilon$ (estimated from NDVI):
+From a satellite thermal band, brightness temperature $BT$ is corrected for surface emissivity $\varepsilon$:
 
 $$
 LST = \frac{BT}{1 + \left(\frac{\lambda \, BT}{\rho}\right)\ln \varepsilon}
@@ -74,81 +115,7 @@ $$
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1d4e89,25:2a9d8f,50:ffd166,75:fb5607,100:d00000&height=4" width="100%"/>
 
-## 🔬 Research pipeline
-
-```mermaid
-flowchart LR
-    A["🛰️ Satellite data<br/>Landsat 8/9 · MODIS · Sentinel-2"]:::sat --> B["🌡️ LST retrieval<br/>Google Earth Engine"]:::hot
-    A --> C["🗺️ LULC mapping<br/>2015 → 2025"]:::cool
-    B --> D["🔥 SUHII & hotspots<br/>trends · patterns"]:::hot
-    C --> D
-    D --> E["🤖 Heat drivers<br/>Random Forest + SHAP"]:::ml
-    D --> F["🔮 Future heat<br/>ConvLSTM → 2030 / 2050"]:::ml
-    C --> G["🌀 Urban climate<br/>WRF · LULC scenarios"]:::cool
-    D --> H["🧍 Heat stress<br/>UTFVI"]:::hot
-    E --> I["🏛️ Heat action plans<br/>& policy"]:::policy
-    F --> I
-    G --> I
-    H --> I
-
-    classDef sat fill:#1d4e89,stroke:#4cc9f0,color:#ffffff
-    classDef hot fill:#fb5607,stroke:#ffd166,color:#ffffff
-    classDef cool fill:#2a9d8f,stroke:#9be7da,color:#ffffff
-    classDef ml fill:#6a1b9a,stroke:#ce93d8,color:#ffffff
-    classDef policy fill:#d00000,stroke:#ffd166,color:#ffffff
-```
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### 🌡️ Objective 1
-**Heat from space + ML**
-
-- SUHII trends & hotspots, 2015–2025
-- LULC change detection
-- Drivers with **RF + SHAP**
-- **ConvLSTM** projections to 2030 / 2050
-
-</td>
-<td width="33%" valign="top">
-
-### 🌀 Objective 2
-**Modelling urban climate**
-
-- **WRF** simulations
-- LULC 2015 vs 2025 scenarios
-- How land cover change alters urban heat
-
-</td>
-<td width="33%" valign="top">
-
-### 🧍 Objective 3
-**Heat & people**
-
-- Thermal comfort via **UTFVI**
-- Where people are most exposed
-- Inputs for city **heat action plans**
-
-</td>
-</tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1d4e89,25:2a9d8f,50:ffd166,75:fb5607,100:d00000&height=4" width="100%"/>
-
-## 🗺️ Study cities: five climates, one question
-
-| | City | Köppen climate | Why it matters for UHI |
-|:-:|---|:-:|---|
-| 🏜️ | **Jodhpur** | BWh · hot desert | Bare dry surroundings, so the city can even act as a daytime *cool* island |
-| 🌾 | **Patna** | Cwa · humid subtropical | Dense, fast-growing city on the Gangetic plain |
-| ⛰️ | **Guwahati** | Cwa · humid subtropical | Hills, wetlands and rapid expansion in the Northeast |
-| 🌊 | **Visakhapatnam** | Aw · tropical savanna | Coastal city where sea breezes shape the heat |
-| 🏞️ | **Pune** | Aw / BSh · tropical wet–dry | Plateau city with strong peri-urban growth |
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1d4e89,25:2a9d8f,50:ffd166,75:fb5607,100:d00000&height=4" width="100%"/>
-
-## 🧮 My thermal toolbox
+## 🧮 Thermal toolbox
 
 <table>
 <tr>
@@ -194,39 +161,18 @@ flowchart LR
   <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white"/>
   <img src="https://img.shields.io/badge/GDAL_·_Rasterio-5CAE58?style=for-the-badge&logo=osgeo&logoColor=white"/>
   <img src="https://img.shields.io/badge/GeoPandas-139C5A?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SHAP-Explainable_AI-8A2BE2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/WRF-Urban_Modelling-1f6feb?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
 </p>
 
-**🛰️ Data I work with**
+**🛰️ Sensors & data I work with**
 
 <p>
   <img src="https://img.shields.io/badge/Landsat_8%2F9-TIRS_·_OLI-d00000?style=flat-square"/>
-  <img src="https://img.shields.io/badge/MODIS-MOD11_·_MYD11-fb5607?style=flat-square"/>
+  <img src="https://img.shields.io/badge/MODIS-LST-fb5607?style=flat-square"/>
   <img src="https://img.shields.io/badge/Sentinel--2-MSI-ffb703?style=flat-square"/>
-  <img src="https://img.shields.io/badge/ESA-WorldCover-2a9d8f?style=flat-square"/>
+  <img src="https://img.shields.io/badge/ECOSTRESS-thermal-2a9d8f?style=flat-square"/>
   <img src="https://img.shields.io/badge/SRTM-DEM-1d4e89?style=flat-square"/>
   <img src="https://img.shields.io/badge/ERA5-Reanalysis-6a1b9a?style=flat-square"/>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1d4e89,25:2a9d8f,50:ffd166,75:fb5607,100:d00000&height=4" width="100%"/>
-
-## 🚧 Currently heating up
-
-- [x] Study design: 5 cities × 5 climates, 2015–2025
-- [ ] 🌡️ GEE pipelines for LST, SUHII and LULC *(in progress)*
-- [ ] 📄 Paper 1: **SUHII trends, LULC change & drivers (RF + SHAP)**, target April 2027
-- [ ] 🔮 ConvLSTM forecasting of urban LST
-- [ ] 🌀 WRF experiments on LULC-driven warming
-- 🎓 Also guiding a bachelor's project on **ML-based LULC → LST → UTFVI prediction**
-
-## 📌 Featured repositories
-
-<!-- Swap these for your real repos once they are live -->
-<p align="center">
-  <a href="https://github.com/Pranjal-KGogoi/uhi-india-gee"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Pranjal-KGogoi&repo=uhi-india-gee&theme=transparent&title_color=ff8c42&icon_color=ffd166&text_color=c9d1d9&hide_border=true"/></a>
-  <a href="https://github.com/Pranjal-KGogoi/suhi-drivers-rf-shap"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Pranjal-KGogoi&repo=suhi-drivers-rf-shap&theme=transparent&title_color=ff8c42&icon_color=ffd166&text_color=c9d1d9&hide_border=true"/></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1d4e89,25:2a9d8f,50:ffd166,75:fb5607,100:d00000&height=4" width="100%"/>
