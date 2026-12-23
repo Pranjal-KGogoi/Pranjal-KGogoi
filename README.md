@@ -27,12 +27,7 @@
 
 I'm a **Ph.D. scholar in Earth Sciences at IIT Roorkee**. My domain is the **Urban Heat Island (UHI)** and **thermal remote sensing**: using satellite thermal data to understand why cities get hotter than their surroundings, and what that means for the people who live in them.
 
-```yaml
-domain:     [Urban Heat Island, Thermal Remote Sensing, Urban Climate]
-tools_of:   [Land Surface Temperature, Spectral Indices, GeoAI]
-based_in:   India 🇮🇳
-open_to:    collaborations · discussions · learning together
-```
+
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1d4e89,25:2a9d8f,50:ffd166,75:fb5607,100:d00000&height=4" width="100%"/>
 
