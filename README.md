@@ -88,23 +88,9 @@ flowchart LR
     classDef cool fill:#2a9d8f,stroke:#9be7da,color:#ffffff
 ```
 
-<details>
-<summary><b>🛰️ How Land Surface Temperature is retrieved (click to expand)</b></summary>
-<br>
 
-From a satellite thermal band, brightness temperature $BT$ is corrected for surface emissivity $\varepsilon$:
 
-$$
-LST = \frac{BT}{1 + \left(\frac{\lambda \, BT}{\rho}\right)\ln \varepsilon}
-\qquad \rho = \frac{hc}{\sigma} \approx 1.438 \times 10^{-2}\ \text{m K}
-$$
 
-| Step | Input | Output |
-|---|---|---|
-| 1 | Thermal DN → radiance | $L_\lambda$ |
-| 2 | Radiance → brightness temperature | $BT$ |
-| 3 | NDVI → fractional vegetation → emissivity | $\varepsilon$ |
-| 4 | Emissivity correction | **LST (°C)** |
 
 </details>
 
@@ -154,6 +140,9 @@ $$
 <p align="center">
   <img src="https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=for-the-badge&logo=googleearth&logoColor=white"/>
   <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white"/>
+  <img src="https://img.shields.io/badge/🌐_ArcGIS_Pro-2C7AC3?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/🗺️_ArcMap-005E95?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/🐍_ArcPy-2C7AC3?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/GDAL_·_Rasterio-5CAE58?style=for-the-badge&logo=osgeo&logoColor=white"/>
   <img src="https://img.shields.io/badge/GeoPandas-139C5A?style=for-the-badge&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
