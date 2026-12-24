@@ -186,6 +186,7 @@ Rise in **exposure to extreme heat** in India's largest cities over the past thr
 ## 🤝 Let's connect: let's cool our cities together
 
 <p align="center">
+  <a href="https://pranjal-kgogoi.github.io"><img src="https://img.shields.io/badge/Portfolio-ff6b2c?style=for-the-badge"/></a>
   <a href="mailto:pranjalkg.iitr@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://scholar.google.com/citations?user=Um0R4cMAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white"/></a>
   <a href="[https://orcid.org/my-orcid?orcid=0009-0007-1781-1482]"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"/></a>
